@@ -1,0 +1,51 @@
+@use 'src/styles/media';
+@use 'src/styles/variables';
+
+.root {
+    grid-column: span 2;
+    transition:
+        color,
+        background-color 0.2s ease;
+    margin-top: -8px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 0.75rem;
+    line-height: 14px;
+
+    @include media.vw-small-up {
+        margin-left: -10px;
+    }
+
+    &[data-status='not-set'],
+    &[data-status='exceeded'] {
+        background-color: rgba(variables.$color-text-error-default, 0.08);
+        color: variables.$color-text-error-default;
+    }
+
+    &[data-status='nearly-exceeded'] {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        background-color: variables.$color-light-orange;
+        color: variables.$color-orange;
+    }
+}
+
+.close {
+    flex-shrink: 0;
+    opacity: 0.5;
+
+    @include media.no-touch {
+        &:hover {
+            opacity: 1;
+        }
+    }
+
+    &:focus-visible {
+        opacity: 1;
+    }
+
+    svg {
+        --cb-icon-size: 100%;
+    }
+}

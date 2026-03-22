@@ -1,0 +1,96 @@
+@use 'src/styles/media';
+
+$base-padding: 32px;
+
+.close {
+    --cb-icon-size: 24px;
+    --cb-size: 48px;
+
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: var(--mantine-color-gray-6);
+}
+
+.header {
+    padding: $base-padding $base-padding 0 $base-padding;
+}
+
+.title {
+    font-weight: 600;
+    font-size: var(--mantine-h3-font-size);
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    box-sizing: content-box;
+    padding: 0;
+}
+
+.navigation {
+    margin: 10px $base-padding 0;
+}
+
+.link {
+    color: inherit;
+    text-decoration: underline dashed var(--mantine-color-gray-5);
+}
+
+.form {
+    display: grid;
+    grid-template-areas:
+        'editor editor'
+        'divider divider'
+        'reset submit';
+
+    @include media.vw-small-down {
+        grid-template-areas:
+            'editor'
+            'divider'
+            'reset'
+            'submit';
+    }
+}
+
+.editor {
+    grid-area: editor;
+    margin-inline: $base-padding;
+    border: 1px solid var(--mantine-color-gray-3);
+    width: unset;
+    min-height: 188px;
+}
+
+.divider {
+    grid-area: divider;
+    margin-top: $base-padding;
+    background-color: var(--mantine-color-gray-3);
+    width: 100%;
+}
+
+.reset,
+.submit {
+    margin: $base-padding 24px;
+}
+
+.reset {
+    grid-area: reset;
+    align-self: center;
+    justify-self: start;
+
+    @include media.vw-small-down {
+        justify-self: stretch;
+        margin: 24px $base-padding 0;
+    }
+}
+
+.submit {
+    grid-area: submit;
+    justify-self: end;
+
+    @include media.vw-small-down {
+        justify-self: stretch;
+        margin: 16px $base-padding 24px;
+    }
+}

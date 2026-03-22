@@ -1,0 +1,80 @@
+@use '../media';
+
+$search-bar-height: 24px;
+
+.inputRoot {
+    &[data-variant='search-bar'] {
+        border: 1px solid var(--mantine-color-gray-4);
+        border-radius: 4px;
+
+        .wrapper {
+            --input-height: #{$search-bar-height};
+            --input-size: #{$search-bar-height};
+
+            gap: 4px;
+        }
+
+        .input {
+            padding-inline-start: 28px;
+            padding-block: 10px;
+            font-weight: 500;
+            line-height: 1.17;
+
+            @include media.no-touch-font-size(12px);
+        }
+    }
+}
+
+.buttonRoot {
+    &[data-size='sm'] {
+        padding-inline-start: 16px;
+        padding-inline-end: 16px;
+        font-weight: 400;
+
+        .inner {
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .section {
+            margin-inline-start: 0;
+            margin-inline-end: 0;
+        }
+    }
+
+    &[data-variant='outline'] {
+        border: 1px solid #e7e7ef;
+        background-color: transparent;
+        color: #384a5d;
+    }
+
+    &[data-variant='datepicker'] {
+        transition: background-color 0.1s;
+        border-width: 0;
+        border-radius: 0;
+        background-color: transparent;
+        padding: 0 8px;
+        color: var(--mantine-color-black);
+        font-weight: 400;
+
+        &:hover {
+            background-color: rgb(197 197 197 / 12%);
+            color: var(--mantine-color-black);
+        }
+    }
+}
+
+.typographyStylesProviderRoot {
+    p {
+        // Sync TipTap and Typography
+        margin-bottom: calc(0.4375rem * var(--mantine-scale));
+
+        &:empty {
+            height: 1em;
+        }
+    }
+
+    code {
+        padding-inline: unset;
+    }
+}

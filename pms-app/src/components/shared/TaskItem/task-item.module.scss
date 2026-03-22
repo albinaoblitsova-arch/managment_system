@@ -1,0 +1,44 @@
+.disabled {
+    opacity: 0.4;
+    animation: pulse 0.7s ease-in-out infinite;
+    pointer-events: none;
+
+    * {
+        pointer-events: none;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.comment {
+    flex-grow: 1;
+    overflow: hidden;
+    color: #212529;
+    font-size: 14px;
+    text-overflow: ellipsis;
+
+    div,
+    p,
+    ol,
+    ul {
+        display: inline;
+        margin: 0;
+        padding: 0 8px 0 0;
+    }
+
+    li {
+        display: inline list-item;
+    }
+
+    span {
+        white-space: nowrap;
+    }
+}

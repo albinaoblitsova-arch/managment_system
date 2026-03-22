@@ -1,0 +1,8 @@
+$filter-bar-height: 95px;
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - #{$filter-bar-height});
+    overflow: auto;
+}

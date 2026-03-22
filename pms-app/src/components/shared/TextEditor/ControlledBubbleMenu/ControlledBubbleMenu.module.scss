@@ -1,0 +1,12 @@
+.root {
+    --width: calc(var(--available-width) * 1px);
+    --height: calc(var(--available-height) * 1px);
+
+    z-index: 1000;
+    max-width: var(--width);
+    max-height: var(--height);
+}
+
+.inner {
+    overflow: auto;
+}

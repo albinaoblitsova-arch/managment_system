@@ -1,0 +1,59 @@
+@use 'src/styles/media';
+
+.root {
+    $focus-bg: #ededeb;
+
+    --text-fz: 14px;
+    --text-lh: 1;
+
+    display: grid;
+    position: relative;
+    grid:
+        'avatar name' min-content
+        'avatar guild' min-content / min-content 1fr;
+    flex: 1;
+    gap: 6px 12px;
+    border-radius: 8px;
+    overflow: visible;
+    font:
+        14px/1.2 Inter,
+        sans-serif;
+
+    @include media.no-touch {
+        &:hover {
+            background-color: $focus-bg;
+        }
+    }
+
+    &:focus-visible {
+        background-color: $focus-bg;
+    }
+}
+
+.avatar {
+    grid-area: avatar;
+    align-self: center;
+}
+
+.name {
+    display: flex;
+    grid-area: name;
+    align-items: center;
+    gap: 0.3em;
+    overflow: hidden;
+    color: #212529;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.guild {
+    display: flex;
+    grid-area: guild;
+    gap: 4px;
+    overflow: hidden;
+    color: #868e96;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    --text-lh: 1.5;
+}

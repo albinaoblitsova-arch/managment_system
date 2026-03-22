@@ -1,0 +1,58 @@
+%text {
+    line-height: 1.13;
+
+    @media (width <= 60em) {
+        font-size: 0.875rem;
+    }
+}
+
+.label {
+    :root & {
+        @extend %text;
+
+        margin-bottom: 12px;
+        font-weight: 600;
+    }
+}
+
+.input {
+    :root & {
+        @extend %text;
+    }
+}
+
+.textInput {
+    margin-bottom: 24px;
+}
+
+.textArea {
+    margin-bottom: 40px;
+
+    @media (width <= 60em) {
+        margin-bottom: 32px;
+    }
+}
+
+.textAreaInput {
+    :root & {
+        @extend %text;
+
+        min-height: 146px;
+
+        @media (width <= 60em) {
+            min-height: 88px;
+        }
+    }
+}
+
+.switchLabel {
+    font-weight: 600;
+
+    @media (width <= 60em) {
+        font-size: 0.75rem;
+    }
+}
+
+.submit {
+    @extend %text;
+}

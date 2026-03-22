@@ -1,0 +1,7 @@
+.content {
+    font-size: 0.875em;
+
+    blockquote {
+        font-size: inherit;
+    }
+}

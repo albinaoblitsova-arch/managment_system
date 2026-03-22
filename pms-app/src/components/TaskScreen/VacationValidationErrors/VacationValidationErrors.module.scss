@@ -1,0 +1,26 @@
+@use 'src/styles/variables';
+
+.validationErrors {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 16px;
+    border-radius: 10px;
+    background-color: variables.$color-light-orange;
+    padding: 10px 12px;
+    color: variables.$color-orange;
+}
+
+.validationError,
+.validationErrorsTitle,
+.validationErrorsList {
+    margin: 0;
+}
+
+.validationError {
+    font-size: 0.8em;
+}
+
+.validationErrorsList {
+    padding-left: 16px;
+}

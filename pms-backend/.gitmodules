@@ -1,0 +1,6 @@
+[submodule "feip/migration-generator"]
+	path = feip/migration-generator
+	url = ../../backend/php-packages/feip-dev-laravel-migration-generator.git
+[submodule "feip/dbal"]
+	path = feip/dbal
+	url = ../../backend/php-packages/feip-dbal.git

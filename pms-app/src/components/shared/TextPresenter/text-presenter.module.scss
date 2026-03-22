@@ -1,0 +1,17 @@
+@layer mantine, default;
+
+@layer default {
+    .root {
+        border: none;
+
+        :global(.ProseMirror) {
+            @container (width < 40em) {
+                padding: 0.25em;
+            }
+        }
+    }
+
+    .content {
+        background-color: transparent;
+    }
+}

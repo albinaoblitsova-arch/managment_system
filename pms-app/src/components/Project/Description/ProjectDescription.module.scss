@@ -1,0 +1,96 @@
+@use 'src/styles/media';
+
+%root {
+    position: relative;
+    overflow: hidden;
+
+    @include media.no-touch {
+        &:hover {
+            background-color: var(--mantine-color-gray-0);
+        }
+    }
+
+    &:focus-visible {
+        background-color: var(--mantine-color-gray-0);
+    }
+}
+
+.description {
+    @extend %root;
+
+    --display-visible: block;
+    --display-hidden: none;
+    --scroll-indicator-display: var(--display-hidden);
+    --scroll-indicator-background-color: var(--mantine-color-body);
+
+    border-radius: 4px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    background: inherit;
+
+    @include media.vw-small-down {
+        width: 100%;
+    }
+
+    &::before {
+        display: var(--scroll-indicator-display);
+        position: absolute;
+        bottom: 0;
+        z-index: 1;
+        box-shadow: 0 -3px 0 var(--scroll-indicator-background-color);
+        border-block: 1px solid var(--mantine-color-gray-2);
+        background: var(--scroll-indicator-background-color);
+        width: 100%;
+        height: 4px;
+        content: '';
+    }
+}
+
+.dotsIcon {
+    display: var(--scroll-indicator-display);
+    position: absolute;
+    right: 0;
+    bottom: 4px;
+    z-index: 2;
+    border-top-left-radius: var(--mantine-radius-default);
+    background: var(--mantine-color-body);
+    padding: 0.5em;
+    color: var(--mantine-color-gray-6);
+}
+
+.empty {
+    @extend %root;
+
+    color: var(--mantine-color-gray-6);
+    font-weight: 400;
+
+    :global(.mantine-Button-inner) {
+        justify-content: flex-start;
+    }
+}
+
+.empty:global(.mantine-Button-root) {
+    justify-content: flex-start;
+
+    :global(.mantine-Button-inner) {
+        justify-content: flex-start;
+    }
+
+    :global(.mantine-Button-label) {
+        text-align: left;
+    }
+}
+
+.descriptionPresenter {
+    flex-shrink: 0;
+    margin-bottom: 0;
+    background-color: transparent;
+    max-height: 5.75em;
+    overflow: hidden;
+    font-size: 14px;
+
+    :global(.ProseMirror) {
+        margin: 0;
+        padding: 4px 8px;
+    }
+}

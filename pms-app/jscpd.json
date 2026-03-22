@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SchemaStore/schemastore/refs/heads/master/src/schemas/json/jscpd.json",
+  "pattern": "src/**/*",
+  "reporters": ["html"],
+  "output": "duplicates-report",
+  "blame": true,
+  "gitignore": true,
+  "exitCode": 1
+}

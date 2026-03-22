@@ -1,0 +1,84 @@
+@use 'src/styles/media';
+
+.root {
+    display: grid;
+    grid-template:
+        'avatar name'
+        'avatar guild' / auto 1fr;
+    gap: 4px 16px;
+
+    --text-fz: 14px;
+    --text-lh: 1;
+}
+
+.avatar {
+    grid-area: avatar;
+    align-self: center;
+}
+
+.name {
+    display: flex;
+    grid-area: name;
+    gap: 2px;
+}
+
+.nameText {
+    overflow: hidden;
+    color: #212529;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.chevron {
+    transition: transform 0.2s ease-in-out;
+
+    &.reversed {
+        transform: rotate(-180deg);
+    }
+}
+
+.guild {
+    display: flex;
+    grid-area: guild;
+    gap: 4px;
+    overflow: hidden;
+    color: #868e96;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    --text-lh: 1.5;
+}
+
+.guildGradient {
+    background-clip: text;
+    color: transparent;
+}
+
+.dropdown {
+    border-color: var(--mantine-color-gray-3);
+    border-radius: 8px;
+    max-width: 216px;
+}
+
+.searchInput {
+    --input-padding-inline-start: calc(var(--input-left-section-size) + 8px);
+
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    height: 42px;
+}
+
+.options {
+    max-height: 164px;
+    overflow-y: auto;
+
+    &.empty {
+        padding: 0;
+    }
+}
+
+.option {
+    display: flex;
+    gap: 8px;
+    padding: 8px 6px;
+}

@@ -1,0 +1,34 @@
+FROM php:8.3-fpm
+
+# Установка Composer
+COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
+
+# Установка зависимостей
+RUN apt-get update && apt-get install -y \
+    libpq-dev \
+    libzip-dev \
+    libicu-dev \
+    libxml2-dev \
+    libcurl4-openssl-dev \
+    zip \
+    git \
+    unzip 
+
+# Установка расширений PHP
+RUN docker-php-ext-install pdo pdo_pgsql zip xml intl curl
+
+# Create unprivileged user
+RUN groupadd appuser \
+    && useradd -m -g appuser -s /bin/bash appuser
+USER appuser:appuser
+COPY --chown=appuser:appuser docker/.bashrc /home/appuser/
+
+# Allow Composer to use all available RAM while installing packages
+ENV COMPOSER_MEMORY_LIMIT="-1"
+
+WORKDIR /var/www/
+COPY --chown=appuser:appuser . .
+
+RUN composer install
+
+CMD ["php-fpm"]

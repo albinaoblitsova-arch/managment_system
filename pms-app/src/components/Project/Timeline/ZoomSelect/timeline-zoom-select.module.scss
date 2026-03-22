@@ -1,0 +1,27 @@
+.input {
+    --input-height: 24px;
+    --input-size: 24px;
+    --input-fz: 12px;
+    --input-font-family: inter;
+    --input-line-height: 1;
+    --input-padding: 0;
+    --input-color: #495057;
+
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+
+    &:hover {
+        border-color: rgb(34 139 230 / 80%);
+        background-color: rgb(34 139 230 / 8%);
+        color: rgb(76 110 245 / 80%);
+    }
+}
+
+.dropdown {
+    color: #495057;
+}
+
+.option {
+    text-transform: capitalize;
+}

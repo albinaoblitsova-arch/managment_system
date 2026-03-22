@@ -1,0 +1,19 @@
+variables:
+  CI_NODE_IMAGE: node:22.16.0-alpine
+  CI_TEST_TSC: true
+  CI_TEST_ESLINT: true
+  CI_TEST_STYLELINT: true
+  CI_TEST_LINTSASS: true
+  CI_TEST_KNIP: true
+  CI_TEST_JSCPD: false
+  CI_TEST_TEST: true
+
+include:
+  - project: ci/feip-dev-php-gitlab-ci-config
+    file:
+      - nextjs/base.yaml
+      - nextjs/test.colon.yaml
+      - nextjs/test.sonar.yaml
+      - nextjs/deploy.develop.yaml
+      - nextjs/deploy.feature.yaml
+      - nextjs/deploy.master.yaml

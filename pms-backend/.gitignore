@@ -1,0 +1,14 @@
+# Backend
+/.env
+/public/storage
+/storage/*.key
+/vendor
+
+# Development software
+.phpunit.result.cache
+/.idea
+/.phpstorm.meta.php
+/reference
+
+# Publishing
+/public/evcqAyTH9zrFL2WVmtGJMAZUAOtZhXtn/

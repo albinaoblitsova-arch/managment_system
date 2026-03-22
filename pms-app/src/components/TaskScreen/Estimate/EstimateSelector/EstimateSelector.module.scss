@@ -1,0 +1,114 @@
+@use 'src/styles/variables';
+
+%text {
+    font-size: 0.875rem;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+%clearButton {
+    appearance: none;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    padding: 0;
+}
+
+.label {
+    @extend %text;
+
+    color: var(--mantine-color-dimmed);
+}
+
+.wrapper {
+    display: inline-flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    border-radius: 4px;
+    height: 20px;
+}
+
+.display {
+    @extend %text;
+    @extend %clearButton;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+        background-color: variables.$color-background-gray-light-hover;
+    }
+
+    &[data-status='not-set'],
+    &[data-status='exceeded'] {
+        color: variables.$color-text-error-default;
+    }
+
+    &[data-status='baseline'] {
+        color: variables.$color-text-default;
+    }
+
+    &[data-status='nearly-exceeded'] {
+        color: variables.$color-orange;
+    }
+}
+
+.initial {
+    @extend %text;
+    @extend %clearButton;
+
+    cursor: pointer;
+    margin-left: 4px;
+    color: variables.$color-text-placeholder;
+}
+
+:root {
+    .timeInput {
+        transition: background-color 0.2s ease;
+        border: none;
+        border-radius: 0;
+        background-color: variables.$color-background-gray-light-hover;
+        padding: 0 4px;
+        max-width: 84px;
+        max-height: 20px;
+
+        &:focus {
+            outline: none;
+        }
+
+        & input {
+            background-color: transparent;
+            height: 20px;
+            min-height: 20px;
+            color: variables.$color-black;
+            line-height: 16px;
+        }
+    }
+}
+
+.presetsRoot {
+    --popover-border-color: var(--mantine-color-gray-0);
+
+    box-shadow:
+        0 1px 3px 0 #0000000d,
+        0 10px 15px -5px #0000001a,
+        0 7px 7px -5px #0000000a;
+    border-radius: var(--mantine-radius-md);
+    padding-inline: 8px;
+    padding-block: 6px 8px;
+}
+
+.presetsTitle {
+    margin-bottom: 6px;
+    font-size: 0.625rem;
+    line-height: 1.2;
+    letter-spacing: 0;
+}
+
+.presets {
+    display: flex;
+    gap: 4px;
+}
+
+.preset {
+    flex-shrink: 0;
+}

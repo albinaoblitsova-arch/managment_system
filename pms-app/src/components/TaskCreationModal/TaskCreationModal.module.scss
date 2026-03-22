@@ -1,0 +1,31 @@
+.descriptionField {
+    min-height: 65px;
+    max-height: 384px;
+}
+
+.estimateInputTrigger {
+    min-height: 32px;
+}
+
+.statusButton {
+    min-height: 36px;
+}
+
+.vacationFormTitle {
+    margin: 24px 0 8px;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 32px;
+}
+
+.vacationFormInfoBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+}
+
+.vacationFormInfoItem {
+    margin: 0;
+}

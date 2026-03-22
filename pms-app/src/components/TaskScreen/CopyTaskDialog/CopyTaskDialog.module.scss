@@ -1,0 +1,14 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input {
+    margin-bottom: 16px;
+}
+
+.button {
+    align-self: end;
+    margin-top: 16px;
+}

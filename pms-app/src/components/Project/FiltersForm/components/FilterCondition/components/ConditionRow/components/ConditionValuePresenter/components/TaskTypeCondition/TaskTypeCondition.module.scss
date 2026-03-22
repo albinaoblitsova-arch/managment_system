@@ -1,0 +1,26 @@
+:root {
+    .root {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .pill {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .input {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-width: 204px;
+    }
+
+    .pillsList {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+}

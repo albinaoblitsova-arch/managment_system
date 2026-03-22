@@ -1,0 +1,19 @@
+#!/bin/sh
+
+case $(uname | tr '[:upper:]' '[:lower:]') in
+    mingw64*)
+        export PLATFORM=windows
+        ;;
+esac
+
+if [ "${PLATFORM}" = "windows" ]
+then
+    # Get Windows-style project root path
+    PWD=$(cmd.exe /C "echo %CD%")
+    # Make workdir Windows-style path
+    export MSYS_NO_PATHCONV=1
+    # See phpqa.cmd for explanation
+    ENV_OVERRIDE="-e ENABLE_DOCKER_HYPER_V_BACKEND_FILE_PERMISSIONS_ISSUE_WORKAROUND=1"
+fi
+
+docker run ${ENV_OVERRIDE} --rm --network=none --volume="${PWD}":/app --workdir=/app --interactive jakzal/phpqa:php8.3-alpine "$@"

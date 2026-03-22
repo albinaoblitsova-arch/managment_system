@@ -1,0 +1,33 @@
+$vw-small: 60em;
+
+@mixin no-touch {
+    @media (hover: hover) and (pointer: fine) {
+        @content;
+    }
+}
+
+@mixin touch {
+    @media (hover: none) and (pointer: coarse) {
+        @content;
+    }
+}
+
+@mixin no-touch-font-size($size) {
+    font-size: 1rem;
+
+    @include no-touch {
+        font-size: $size;
+    }
+}
+
+@mixin vw-small-down {
+    @media (max-width: $vw-small) {
+        @content;
+    }
+}
+
+@mixin vw-small-up {
+    @media (min-width: #{$vw-small + 0.001em}) {
+        @content;
+    }
+}

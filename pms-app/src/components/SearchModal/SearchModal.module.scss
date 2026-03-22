@@ -1,0 +1,42 @@
+.praysContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.prayEmoji {
+    animation: bounce 0.5s infinite alternate;
+    font-size: 24px;
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-10px);
+    }
+}
+
+.users {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.user {
+    border-bottom: 1px solid var(--mantine-color-gray-3);
+    padding: 4px 0;
+}
+
+.userLink {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}

@@ -1,0 +1,30 @@
+@use 'src/styles/media';
+
+.root {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    text-align: left;
+
+    @include media.vw-small-down {
+        flex-flow: column;
+
+        .groupBySelect,
+        .sortBySelect {
+            width: 100%;
+        }
+    }
+}
+
+.groupBySelect {
+    width: 230px;
+}
+
+.sortBySelect {
+    width: 180px;
+}
+
+.filterButton {
+    align-self: flex-end;
+    margin-bottom: 4px;
+}

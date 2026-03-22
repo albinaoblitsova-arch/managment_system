@@ -1,0 +1,11 @@
+.root {
+    display: grid;
+    grid-template-columns: 1fr min-content;
+    gap: 8px;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}

@@ -1,0 +1,18 @@
+variables:
+   CI_BASE_IMAGE: php:8.3-fpm
+
+include:
+  - project: ci/feip-dev-php-gitlab-ci-config
+    file:
+      - laravel/laravel12-php83.yml
+      - modules/phpunit-wo-protocol-coverage.yml
+      - modules/php_cs_fixer.yml
+      - pms/base.yaml
+      - pms/deploy.develop.yaml
+      - pms/deploy.feature.yaml
+      - pms/deploy.master.yaml
+
+verify-generate-meta:
+  stage: test
+  rules:
+   - when: never

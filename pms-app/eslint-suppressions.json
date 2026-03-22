@@ -1,0 +1,27 @@
+{
+  "src/api/base.ts": {
+    "effector/no-patronum-debug": {
+      "count": 2
+    }
+  },
+  "src/components/CareTask/CareTaskForm/CareTaskForm.tsx": {
+    "effector/mandatory-scope-binding": {
+      "count": 1
+    }
+  },
+  "src/store/home/model/factory.ts": {
+    "effector/require-pickup-in-persist": {
+      "count": 2
+    }
+  },
+  "src/store/projects/tree/lib.ts": {
+    "no-param-reassign": {
+      "count": 1
+    }
+  },
+  "src/store/settings/model.ts": {
+    "effector/require-pickup-in-persist": {
+      "count": 1
+    }
+  }
+}

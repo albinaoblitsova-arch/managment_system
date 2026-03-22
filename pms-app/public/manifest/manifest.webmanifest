@@ -1,0 +1,12 @@
+{
+  "name": "СУП",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "white",
+  "theme_color": "white",
+  "icons": [
+    { "src": "/manifest/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/manifest/icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" },
+    { "src": "/manifest/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

@@ -1,0 +1,54 @@
+$header-height: 118px;
+
+.root {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--mantine-color-body);
+    height: 100%;
+}
+
+.header {
+    position: relative;
+    flex-shrink: 0;
+    background-color: inherit;
+    height: $header-height;
+}
+
+.groupContainer {
+    display: flex;
+    position: relative;
+    flex: 1;
+    flex-direction: column;
+    background-color: inherit;
+    min-height: 0;
+}
+
+.tabs {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    background-color: inherit;
+    min-height: 0;
+}
+
+.tab {
+    &:not([data-active]) {
+        color: var(--mantine-color-gray-6);
+    }
+}
+
+.panel {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.description {
+    position: relative;
+    flex-shrink: 0;
+    margin-top: 0;
+    border-bottom: 1px solid #e9ecef;
+    background-color: inherit;
+    padding: 0 24px 16px;
+}

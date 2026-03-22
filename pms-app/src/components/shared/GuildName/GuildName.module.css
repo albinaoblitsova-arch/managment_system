@@ -1,0 +1,82 @@
+.textClip {
+    background-clip: text;
+    color: transparent;
+}
+
+.analysts {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(21, 84%, 80%),
+        hsl(319, 51%, 76%) 18%,
+        hsl(276, 92%, 75%) 73%
+    );
+}
+
+.androidDevelopers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(147, 69%, 55%),
+        hsl(151, 83%, 34%),
+        hsl(217, 89%, 61%)
+    );
+}
+
+.designers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(303, 86%, 31%),
+        hsl(283, 89%, 31%) 12%,
+        hsl(267, 77%, 29%) 36%,
+        hsl(235, 100%, 50%) 72%,
+        hsl(198, 79%, 39%)
+    );
+}
+
+.frontendDevelopers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(203, 100%, 50%),
+        hsl(300, 90%, 68%),
+        hsl(7, 100%, 50%),
+        hsl(39, 100%, 50%),
+        hsl(350, 100%, 83%)
+    );
+}
+
+.iOSDevelopers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        red,
+        orange,
+        hsl(51, 100%, 50%),
+        green,
+        blue,
+        indigo,
+        violet
+    );
+}
+
+.phpDevelopers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(330, 100%, 71%),
+        hsl(328, 100%, 54%),
+        hsl(322, 81%, 43%)
+    );
+}
+
+.supportManagers {
+    composes: textClip;
+    background-image: linear-gradient(
+        to right,
+        hsl(260, 60%, 65%),
+        hsl(271, 76%, 53%),
+        hsl(275, 100%, 25%)
+    );
+}

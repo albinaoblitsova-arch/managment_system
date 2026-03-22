@@ -1,0 +1,4 @@
+schema:
+  - https://tasks.t.feip.dev/graphql:
+      headers:
+        X-GRAPHIQL-TOKEN: string_visible_to_graphiql_users
